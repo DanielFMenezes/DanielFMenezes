@@ -1,16 +1,13 @@
-## Hi there 👋
+# Daniel Ferreira de Menezes
 
-<!--
-**DanielFMenezes/DanielFMenezes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Suporte técnico, redes, CFTV e análise inteligente de vídeo local em Manaus/AM.
 
-Here are some ideas to get you started:
+- DM Tech — Soluções em TI & Infraestrutura
+- Ponto eletrônico e controle de acesso: iFractal STOU, ifPonto, Control iD
+- Redes MikroTik, WireGuard, dual-WAN e VPN
+- CFTV Intelbras, Hikvision e EZVIZ, RTSP/ONVIF e OBS Studio
+- Som ao vivo com Soundcraft Ui24R
+- Python, IA local e automação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Formado em Sistemas de Informação, com formação de eletricista.
+Construindo um sistema local-first de análise inteligente de vídeo.
